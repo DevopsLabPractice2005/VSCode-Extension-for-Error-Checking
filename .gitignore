@@ -1,0 +1,16 @@
+# Compiled output
+out
+dist
+node_modules
+.vscode-test/
+*.vsix
+
+# Environment variables (if you use them)
+.env
+.env.local
+
+# Logs
+*.log
+
+# VS Code workspace settings (may contain API keys)
+.vscode/settings.json
